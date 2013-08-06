@@ -1,5 +1,3 @@
-##Tutorials!:
-
 ####WEB BASED MAPS:
 
 **Mapbox's Tilemill:**
