@@ -8,7 +8,7 @@
 # OpenGeoCLE (Maptime Cleveland)
 
 * Meetup group: http://www.meetup.com/cleveland-civic-hacking/
-* Twitter: @OpenGeoCle
+* Twitter: [@OpenGeoCle](http://twitter.com/opengeocle)
 
 # MaptimeNYC
 
