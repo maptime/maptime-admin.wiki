@@ -2,7 +2,8 @@
 
 * Tumblr: http://maptimesf.tumblr.com/
 * Meetup group: http://www.meetup.com/Maptime-SF/
-* Twitter: @MaptimeSF
+* Twitter: [@MaptimeSF](http://twitter.com/MaptimeSF)
+* Github contact: @almccon
 
 # OpenGeoCLE (Maptime Cleveland)
 
