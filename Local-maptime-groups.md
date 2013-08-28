@@ -16,4 +16,4 @@
 
 # MaptimePDX
 
-* Contact:
+* Twitter: [@MaptimePDX](http://twitter.com/maptimepdx)
