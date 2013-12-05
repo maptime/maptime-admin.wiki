@@ -9,6 +9,9 @@ Our first major project, the ABCs of Cartography, is in a separate repository. C
 Ideas for future Maptime sessions:
 
 * [QGIS 2.0](http://www.qgis.org/)
-* [TileMill](http://www.mapbox.com/tilemill/)
+* [TileMill](http://www.mapbox.com/tilemill/) and [CartoCSS](https://www.mapbox.com/carto)
 * [GeoJSON](http://geojson.io)
 * [Field Papers](http://fieldpapers.org/)
+* [CartoDB](http://cartodb.com/)
+* Iron Cartographer with [TileMill2](https://github.com/mapbox/tm2)
+* [OpenStreetMap](http://openstreetmap.org) 201 (what would this entail?)
