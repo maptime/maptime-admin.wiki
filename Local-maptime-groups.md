@@ -21,5 +21,4 @@
 # MaptimeME
 
 * Twitter: [@MaptimeME](https://twitter.com/maptimeme)
-* Email: [maptimeme@gmail.com](mailto:maptimeme@gmail.com)
 * Meetup: [MaptimeME](http://www.meetup.com/MaptimeME)
