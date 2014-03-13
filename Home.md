@@ -1,5 +1,7 @@
 Welcome to the maptime wiki!
 
+Chat with us on IRC! [irc://irc.freenode.org/maptime](irc://irc.freenode.org/maptime)
+
 List of [[local maptime groups]]
 
 Right now some of us are working on the ["See Through Maps" Competition](http://globalurbanhumanities.berkeley.edu/call-for-maps-and-map-critiques-from-all-disciplines)
