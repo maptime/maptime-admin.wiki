@@ -2,12 +2,12 @@
 
 #### Tilemill 
 
-- **[Tilemill Crashcourse](http://www.mapbox.com/tilemill/docs/crashcourse/introduction/) is a really nice introduction to Tilemill and the basics of web maps.
-- When you've finished that, the **[Tilemill documentation](https://www.mapbox.com/tilemill/docs/guides/add-shapefile/)** contains some excellent guides for more advanced usage.
+- The [Tilemill Crashcourse](http://www.mapbox.com/tilemill/docs/crashcourse/introduction/) is a really nice introduction to Tilemill and the basics of web maps.
+- When you've finished that, the [Tilemill documentation](https://www.mapbox.com/tilemill/docs/guides/add-shapefile/) contains some excellent guides for more advanced usage.
 
 #### Leaflet
 	
-- The **[Leaflet examples page](http://leafletjs.com/examples.html)** is very good; if you're looking to try your hand with Leaflet, it's a great place to start.
+- The [Leaflet examples page](http://leafletjs.com/examples.html) is very good; if you're looking to try your hand with Leaflet, it's a great place to start.
 	
 #### D3
 	
