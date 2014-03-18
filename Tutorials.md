@@ -26,7 +26,7 @@
 - [iD, a modern in-browser map editor for OSM](http://www.mapbox.com/blog/new-map-editor-launches-openstreetmap/)
 - [Editing OSM with Tilemill and iD and satellite imagery](http://www.mapbox.com/blog/tracing-landsat8-for-osm/)
 
-### TRADITIONAL MAPPING:
+### Traditional mapping
 
 #### Quantum GIS (QGIS)
 
