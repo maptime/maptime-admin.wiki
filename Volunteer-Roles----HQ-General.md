@@ -1,0 +1,37 @@
+## Volunteer Roles // HQ General
+
+Onboarding!
+
+* Answering email inquiries to hello@maptime.io
+* Adding new organizers to Slack, Github, and the Google Group(s)
+* Adding contact info to the [Chapter Spreadsheet](https://docs.google.com/spreadsheets/d/1JJMqy91xg576U642MGHmgm2W687ZSv0BJXvtso7gi4M/edit#gid=0)
+
+Social media
+* being on Twitter (@maptimeHQ)
+* promoting on Facebook / Google+
+* writing blog posts (for HQ and for chapters)
+* editing/writing a “this week in Maptime” newsletter
+* collecting photos for the [Flickr group](https://www.flickr.com/groups/maptime/)
+
+Chapter Management tasks
+* contact moribund chapters
+* keep list of organizers up to date in the [Chapter Spreadsheet](https://docs.google.com/spreadsheets/d/1JJMqy91xg576U642MGHmgm2W687ZSv0BJXvtso7gi4M/edit#gid=0)
+* keep track of number of meetups happening / conjunctions / chapter anniversaries
+* Create systems to better support these tasks (with Web Team)
+
+Website & Github maintenance
+* approve pull requests (of what?)
+* maintain chapter sites hosted in the main repo
+* create chapter-specific teams within the github organization
+* assist chapters in moving their Maptime content to the Maptime repo
+
+Financial management & Fundraising
+* solicit donations 
+* accept donations
+* allocate funds to chapters as needed
+* manage Xero account (coming soon!)
+
+Volunteer Coordination
+* Make sure that these tasks are happening
+* Answer questions that people may have about what to 
+* Help find new volunteers when old ones are ready to move on
