@@ -1,5 +1,3 @@
-## Volunteer Roles // HQ General
-
 Onboarding!
 
 * Answering email inquiries to hello@maptime.io
