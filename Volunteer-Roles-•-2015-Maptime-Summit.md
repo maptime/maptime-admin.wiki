@@ -1,5 +1,3 @@
-### 2015 Maptime Summit
-
 Pre-event communications
 * Answer questions to attendees like, Where should they stay?
 * Organize couch sleeping / room sharing arrangements
