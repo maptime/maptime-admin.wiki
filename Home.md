@@ -6,5 +6,5 @@ Thanks for your help in shaping the future of our community! Your time and suppo
 
 Follow the links below to sign up and help!
 
-* ### [Volunteer for the 2015 Maptime Summit](https://github.com/maptime/maptime-admin/wiki/Volunteer-Roles-%E2%80%A2-2015-Maptime-Summit)
-* ### [Volunteer for Maptime HQ](https://github.com/maptime/maptime-admin/wiki/Volunteer-Roles-%E2%80%A2-HQ-General)
+### [Volunteer for the 2015 Maptime Summit](https://github.com/maptime/maptime-admin/wiki/Volunteer-Roles-%E2%80%A2-2015-Maptime-Summit)
+### [Volunteer for Maptime HQ](https://github.com/maptime/maptime-admin/wiki/Volunteer-Roles-%E2%80%A2-HQ-General)
