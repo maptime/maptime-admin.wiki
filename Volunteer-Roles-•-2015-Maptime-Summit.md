@@ -12,6 +12,8 @@ Day-of tasks
 * Sitting at registration table
 * Making sure volunteers know where to go
 * Greeters / Making sure questions are answered
+* Photographer!
+* Videographer!
 
 Gifts for volunteers (if we can afford them; my hope is yes!)
 * Decide what the gifts are
