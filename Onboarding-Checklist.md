@@ -6,6 +6,7 @@ There are lots of steps to onboarding a new chapter. Here's what needs to happen
 * Create GitHub repo for new chapter
 * Add new chapter Twitter account to MaptimeHQ twitter list
 * Follow new chapter Twitter account from MaptimeHQ
+* Add chapter twitter integration to Slack #socialmedia channel 
 * Approve requests to join maptime-organizers and maptime-announce email lists
 * Help new chapters who get stuck making chapter repos/websites
 * Send stickers to new chapters
