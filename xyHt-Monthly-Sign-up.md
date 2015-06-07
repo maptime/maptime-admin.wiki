@@ -8,14 +8,15 @@ Have questions? Please submit them to gavin.schrock@xyht.com.
 
 **2015**
 
-July  - Katie Kowalsky - Maptime Madison, writing about Maptime Summit! - @katiekowalsky
+**July** 
+Katie Kowalsky - Maptime Madison, writing about Maptime Summit! - @katiekowalsky
 
-August - 
+**August** 
 
-September - 
+**September** 
 
-October -
+**October**
 
-November -
+**November** 
 
-December -
+**December** 
