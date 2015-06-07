@@ -2,7 +2,7 @@
 
 Have questions? Please submit them to gavin.schrock@xyht.com.
 
-_NOTE: Month listed denotes the month of publishing, meaning that writing happens the month before. For example, July means publishing in July, and writing / submitting the article in June. _
+*NOTE: Month listed denotes the month of publishing, meaning that writing happens the month before. For example, July means publishing in July, and writing / submitting the article in June.*
 
 ###Sign up
 
