@@ -8,7 +8,7 @@ Social media
 * being on Twitter (@maptimeHQ)
 * promoting on Facebook / Google+
 * writing blog posts (for HQ and for chapters)
-* editing/writing a “this week in Maptime” newsletter
+* editing/writing a “this month in Maptime” newsletter
 * collecting photos for the [Flickr group](https://www.flickr.com/groups/maptime/)
 
 Chapter Management tasks
