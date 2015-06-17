@@ -14,7 +14,8 @@ Katie Kowalsky - Maptime Madison, writing about Maptime Summit! - @katiekowalsky
 **August** 
 
 **September** 
-Katie Kowalsky - Maptime Madison (writing about Maptime Madison)
+Katie Kowalsky - Maptime Madison (writing about Maptime Madison)  
+
 **October**
 
 **November** 
