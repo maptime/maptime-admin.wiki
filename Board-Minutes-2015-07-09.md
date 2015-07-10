@@ -32,13 +32,13 @@ We vote to remove the licensing section from the bylaws. It’s too complicated 
 
 Revised bylaws ratified! We're calling this version 1.0.0 (And adding a changelog as an addendum at the bottom of the bylaws to track changes)
 
-## Second agenda item: Treasurer’s statement
+# Second agenda item: Treasurer’s statement
 In general, at this point in the meeting we would state what has come and gone into the bank account. Currently we have $11 in petty cash which Camille will deposit. We also should have a ~$700 check from Eventbrite (proceeds from the Summit) either in the possession of Alan or Beth. Alan will look for this at Stamen and at home today.
 
-## Third agenda item: Fill out + sign bank paperwork 
+# Third agenda item: Fill out + sign bank paperwork 
 We all signed! Camille will take the paperwork to the bank (SF Fire Credit Union) today.
 
-## Fourth agenda item: Decide where to post minutes
+# Fourth agenda item: Decide where to post minutes
 We will post minutes publicly on the maptime-admin wiki. 
 Alan will keep a master copy in Google Drive.
 
