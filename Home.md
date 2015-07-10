@@ -1,5 +1,5 @@
 Hello! Welcome to the Maptime Wiki. We don't plan to use this much, only when it's the right tool for the task.
-Right now we're going to use it to document Maptime HQ Board of Directors meeting minutes.
+Right now we're going to use it to document Maptime HQ Board of Directors meeting minutes. [[For example|Board-Minutes-2015-07-09]].
 
 We're also using the wiki for our **[[Volunteer Role Call|Volunteer-Roles---HQ-General]]**. 
 
