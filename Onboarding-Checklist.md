@@ -8,8 +8,8 @@ Essential tasks:
 * Add organizers to Slack (currently Alan does this, needs help)
 * Add organizers to Github organization (currently Rafa and Brandon do this, but they need help)
 * Create GitHub repo for new chapter (https://github.com/maptime/maptime-admin/blob/master/onboarding.sh)
-* Add new chapter Twitter account to MaptimeHQ twitter list (currently Alan does this)
-* Follow new chapter Twitter account from MaptimeHQ (currently Alan does this)
+* Add new chapter Twitter account to [MaptimeHQ twitter list](https://twitter.com/MaptimeHQ/lists/maptime/members) (currently Alan does this)
+* [Follow](https://twitter.com/MaptimeHQ/following) new chapter Twitter account from MaptimeHQ (currently Alan does this)
 * Add chapter twitter integration to Slack #socialmedia channel (we haven't been keeping this up to date)
 * Help new chapters who get stuck making chapter repos/websites
 * Keep onboarding documentation current (this document!)
