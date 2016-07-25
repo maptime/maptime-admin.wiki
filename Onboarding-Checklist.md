@@ -4,7 +4,7 @@ When someone fills out the [new chapter form](http://maptime.io/start/) a new is
 
 Essential tasks:
 
-* Send emails in response to new chapter inquiries. Say hi!
+* Send emails in response to new chapter inquiries that come to hello@maptime.io. Say hi! And tell them to fill out the [new chapter form](http://maptime.io/start/)!
 * Add organizers to Slack (currently Alan does this, needs help)
 * Add organizers to Github organization (currently Rafa and Brandon do this, but they need help)
 * Create GitHub repo for new chapter (https://github.com/maptime/maptime-admin/blob/master/onboarding.sh)
