@@ -16,8 +16,8 @@ Essential tasks:
 
 Things we used to do, but don't do anymore:
 
-* ~Approve requests to join maptime-organizers and maptime-announce email lists~ (we don't really use these anymore)
-* ~Send stickers to new chapters~ (get your own here: https://www.stickermule.com/user/1070708614/stickers)
+* ~~Approve requests to join maptime-organizers and maptime-announce email lists~~ (we don't really use these anymore)
+* ~~Send stickers to new chapters~~ (get your own here: https://www.stickermule.com/user/1070708614/stickers)
 
 These are bonus things that would be _nice_ to do if we can, but usually we don't do:
 
